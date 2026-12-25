@@ -1,0 +1,7 @@
+# Форензика
+packages:
+  - binwalk
+  - foremost
+  - sleuthkit
+  - libimage-exiftool-perl
+wallpaper_url: https://www.kali.org/wallpapers/images/2026/kali-glitch.jpg

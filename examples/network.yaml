@@ -1,0 +1,7 @@
+# Мережа та AD
+packages:
+  - nmap
+  - netexec
+  - smbclient
+  - enum4linux-ng
+wallpaper_url: https://www.kali.org/wallpapers/images/2026/kali-hack.jpg

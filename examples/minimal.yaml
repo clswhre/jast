@@ -1,0 +1,7 @@
+# Базовий набір
+packages:
+  - curl
+  - git
+  - tree
+  - tmux
+wallpaper_url: https://www.kali.org/wallpapers/images/2026/kali-cubes.jpg

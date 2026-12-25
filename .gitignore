@@ -29,6 +29,12 @@ go.work.sum
 # env file
 .env
 
+*.sh
+*.log
 # Editor/IDE
 # .idea/
 # .vscode/
+
+dist/
+
+jast.log
